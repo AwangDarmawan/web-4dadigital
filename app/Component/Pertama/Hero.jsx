@@ -178,14 +178,13 @@ export default function Hero() {
                   md:text-lg
                 "
               >
-              Wujudkan undangan digital impianmu bersama 4daDigital! 💍
-              Tersedia undangan pernikahan dan khitanan dengan desain elegan, modern, dan responsif, mulai Diskon 60% mulai dari Rp50.000 saja!
+              Buat undangan pernikahan dan khitanan dengan desain elegan, modern, dan responsif, mulai Diskon 60% mulai dari Rp50.000 saja!
 
               Pilih berbagai tema menarik dan bebas request desain, warna, animasi, tulisan bergerak, musik, foto, hingga fitur sesuai keinginanmu. Jumlah tamu tanpa batas, dan undangan bisa langsung dibagikan melalui WhatsApp.
 
               Proses pengerjaan sekitar 1–7 hari, sesuai tingkat kerumitan desain dan permintaan.
 
-              Desain sesuai keinginan, harga terjangkau, momen istimewa jadi lebih berkesan bersama 4daDigital! ✨
+              Desain sesuai keinginan, harga terjangkau, momen istimewa jadi lebih berkesan bersama 4daDigital! 
               </p>
             </header>
 
