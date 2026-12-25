@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+
+  --font-playfair: "Playfair Display", serif;
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-cinzel: "Cinzel", serif;
+  --font-inter: "Inter", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+.nav-link {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-space);
+  font-weight: 700;
+
+  background-image: linear-gradient(to bottom, #8b6b2e, #c9a227, #e5c76b);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  filter: drop-shadow(0 0 15px rgba(201, 162, 39, 0.25));
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+
+  background: linear-gradient(to right, #8b6b2e, #c9a227, #e5c76b);
+}
+
+.nav-link:hover {
+  background-image: linear-gradient(to right, #8b6b2e, #c9a227, #e5c76b);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+/* ========================================
+   CUSTOMER MARQUEE
+======================================== */
+
+.customer-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 5%,
+    black 95%,
+    transparent
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 5%,
+    black 95%,
+    transparent
+  );
+}
+
+.customer-track {
+  display: flex;
+  width: max-content;
+  animation: customer-scroll 25s linear infinite;
+  will-change: transform;
+}
+
+/* Pause ketika hover */
+.customer-marquee:hover .customer-track {
+  animation-play-state: paused;
+}
+
+/* Animasi berjalan terus */
+@keyframes customer-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive speed */
+@media (max-width: 640px) {
+  .customer-track {
+    animation-duration: 20s;
+  }
+}
+
+@media (min-width: 1024px) {
+  .customer-track {
+    animation-duration: 30s;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .customer-track {
+    animation: none;
+    transform: none;
+  }
+
+  .customer-marquee {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+}
