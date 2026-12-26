@@ -9,6 +9,7 @@ const menuItems = [
   { label: "Customer", href: "#customer" },
   { label: "Tema", href: "#tema" },
   { label: "Penggunaan", href: "#penggunaan" },
+  { label: "Artikel", href: "/artikel" },
 ];
 
 export default function Navbar() {

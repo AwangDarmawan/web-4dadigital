@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   applicationName: "4DA Digital",
   icons: {
-  icon: "/favicon.webp",
-  shortcut: "/favicon.webp",
-  apple: "/favicon.webp",
+  icon: "/favicon.png",
+  shortcut: "/favicon.png",
+  apple: "/favicon.png",
 },
 
   keywords: [
